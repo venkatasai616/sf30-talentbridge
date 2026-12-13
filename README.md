@@ -32,3 +32,6 @@ Sample Job Openings Created: Salesforce Developer (Nimbus Software, Open, 2.0 ye
 Open Jobs List View: Filtered where Status equals Open with columns Job Title, Client, and Min Experience, displaying only Salesforce Developer and QA Engineer.
 
 Related List Check: Verified on the Nimbus Software Account record that both Salesforce Developer and Java Lead appear automatically under its Job Openings related list.
+
+## Field Label vs. API Name ##: 
+The Field Label (such as Min Experience) is the user-friendly display name shown in the Salesforce interface, while the API Name (such as Min_Experience__c) is the permanent backend identifier used in formulas, Flows, Apex, and integrations. This allows admins to rename UI labels later without breaking underlying automation.
